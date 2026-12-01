@@ -14,9 +14,15 @@ for n in data:
         
 tuples = list(counts.items())
 
-sorted = sorted(tuples, key=lambda value: value[1], reverse=True)
+sortedL = sorted(tuples, key=lambda value: value[1], reverse=True)
+sortedS = sorted(tuples, key=lambda value: value[1])
 
-print(int(sorted[0][0]) * int(sorted[1][0]) * int(sorted[2][0]))
+# most common
+print(int(sortedL[0][0]) * int(sortedL[1][0]) * int(sortedL[2][0]))
+
+# least common
+print(int(sortedS[0][0]) * int(sortedS[1][0]) * int(sortedS[2][0]))
+
 
 
 
